@@ -1,59 +1,104 @@
-# WebClientes
+# 🌐 Web-Clientes
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.1.
+O **Web-Clientes** é uma aplicação frontend desenvolvida em **Angular**, responsável pela interface de gerenciamento de clientes.
 
-## Development server
+A aplicação se comunica com uma **API REST desenvolvida em Java com Spring Boot**, permitindo realizar operações de cadastro, listagem, atualização e exclusão de clientes.
 
-To start a local development server, run:
+Este projeto demonstra a integração entre **frontend e backend**, utilizando requisições HTTP para consumir os endpoints da API e apresentar os dados ao usuário.
 
-```bash
-ng serve
+---
+
+# 🚀 Tecnologias Utilizadas
+
+- Angular  
+- TypeScript  
+- HTML  
+- CSS  
+- Consumo de API REST  
+
+---
+
+# ⚙ Funcionalidades
+
+A aplicação permite realizar as seguintes operações:
+
+- 📋 Listagem de clientes  
+- ➕ Cadastro de novos clientes  
+- ✏ Atualização de dados dos clientes  
+- ❌ Exclusão de clientes  
+- 🔗 Comunicação com API backend  
+
+---
+
+# 🔗 Integração com Backend
+
+O frontend consome os endpoints da **API de Clientes**, responsável pelas regras de negócio e persistência de dados no banco.
+
+📌 Repositório da API:
+
+https://github.com/Michel-Gomes/Api-Clientes
+
+---
+
+# 🧠 Arquitetura da Aplicação
+
+```
+Angular (Frontend)
+        │
+        ▼
+Spring Boot API (Backend)
+        │
+        ▼
+PostgreSQL (Banco de Dados)
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Essa arquitetura permite separar responsabilidades entre:
 
-## Code scaffolding
+- **Frontend:** interface e interação do usuário  
+- **Backend:** regras de negócio e processamento de dados  
+- **Banco de dados:** armazenamento das informações  
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
+# 📂 Estrutura do Projeto
+
+```
+📦 web-clientes
+ ┣ 📂 app.html
+ ┣ 📂 app.ts
+
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
+
+# ▶ Como Executar o Projeto
+
+### 1️⃣ Clonar o repositório
 
 ```bash
-ng generate --help
+git clone https://github.com/Michel-Gomes/web-clientes.git
 ```
 
-## Building
-
-To build the project run:
+### 2️⃣ Instalar dependências
 
 ```bash
-ng build
+npm install
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### 3️⃣ Executar o projeto
 
 ```bash
-ng test
+ng s -o
 ```
 
-## Running end-to-end tests
+A aplicação estará disponível em:
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
+```
+http://localhost:4200
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+# 💡 Objetivo do Projeto
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Este projeto foi desenvolvido com foco em **prática de desenvolvimento frontend com Angular e integração com API REST em Java**, demonstrando a construção de uma aplicação **full stack com comunicação entre frontend, backend e banco de dados**.
